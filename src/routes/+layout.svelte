@@ -1,5 +1,6 @@
 <script lang="ts">
 	import favicon from '$lib/assets/favicon.svg';
+    import Header from '$lib/Header.svelte';
 
 	let { children } = $props();
 </script>
@@ -21,4 +22,8 @@
 	}
 </style>
 
+<Header />
+
+<main>
 {@render children()}
+</main>

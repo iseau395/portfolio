@@ -1,8 +1,15 @@
 <script lang="ts">
-    const email = "c"+"o"+"l"+"e"+"j"+"a"+"r"+"v"+"i"+"1"+"@"+"g"+"m"+"a"+"i"+"l"+"."+"c"+"o"+"m";
+    import { onMount } from "svelte";
+
+    let email = $state("");
+
+    // save email in js to stop scrapers and spam
+    onMount(() => {
+        email = "ma"+"il"+"to:" + "c"+"o"+"l"+"e"+"j"+"a"+"r"+"v"+"i"+"1"+"@"+"g"+"m"+"a"+"i"+"l"+"."+"c"+"o"+"m";
+    })
 </script>
 
-<a href={email}>Email</a>
+<a href={email} target="_blank" >Email</a>
 
 <style>
     a {
