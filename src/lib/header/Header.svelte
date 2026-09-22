@@ -1,6 +1,8 @@
 <script lang="ts">
     import logo_svg from "$lib/assets/hero_logo.svg";
+    import Cart from "./CartLink.svelte";
     import Email from "./Email.svelte";
+    import Search from "./Search.svelte";
 </script>
 
 <style>
@@ -8,17 +10,18 @@
         height: 80px;
         width: 100%;
 
-        padding: 5px;
+        padding: 7px;
+        gap: 7px;
 
         border: 0;
         border-bottom: 2px;
         border-style: solid;
-        border-color: blue;
+        border-color: #6c69d7;
 
         display: flex;
         flex-direction: column;
 
-        box-sizing: border-box
+        box-sizing: border-box;
     }
 
     .headerlayerone {
@@ -27,23 +30,26 @@
         justify-content: right;
         gap: 20px;
 
-        height: 70%;
-        padding-bottom: 5px;
+        height: 75%;
+        /* padding-bottom: 7px; */
         padding-left: 20px;
         padding-right: 20px;
     }
 
     .headerlayertwo {
-        display: block;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+
         height: 100%;
 
-        position: relative;
+        padding-right: 20px;
     }
 
     a {
-        position: absolute;
+        /* position: absolute;
         top: 0;
-        left: 0;
+        left: 0; */
         height: 100%;
     }
 
@@ -56,12 +62,17 @@
     <!-- layer one -->
     <div class="headerlayerone">
         <Email />
-        <Email />
-        <Email />
     </div>
 
     <!-- layer two -->
     <div class="headerlayertwo">
-        <a href="/"><img src={logo_svg} alt="COLE JARVI"></a>
+        <!-- Hero Logo -->
+        <a href="/">
+            <img src={logo_svg} alt="COLE JARVI" />
+        </a>
+
+        <Search />
+
+        <Cart />
     </div>
 </header>

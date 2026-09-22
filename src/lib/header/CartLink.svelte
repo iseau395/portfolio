@@ -1,0 +1,51 @@
+<div>
+    <a href="/in-progress">
+        IN PROGRESS
+    </a>
+    <span>
+        5
+    </span>
+</div>
+
+<style>
+    div {
+        display: flex;
+        align-items: center;
+    }
+
+    a {
+        font-size: 16px;
+        color: #6c69d7;
+        
+        font-family: "Jost", sans-serif;
+        font-optical-sizing: auto;
+        font-weight: bold;
+        font-style: normal;
+
+        text-decoration: none;
+    }
+
+    a:hover {
+        text-decoration: underline;
+    }
+
+    span {
+        width: 16px;
+        height: 16px;
+        border-radius: 8px;
+
+        position: relative;
+        top: -10px;
+        left: -6px;
+        
+        background-color: rgb(137, 197, 144);
+		font-family: Inter, sans-serif;
+        font-weight: normal;
+        font-size: 12px;
+        color: #413db8;
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+</style>
