@@ -13,7 +13,7 @@
         text-decoration: none;
 
         color: #666;
-        font-size: 12px;
+        /* font-size: 12px; */
     }
 
     a:hover {

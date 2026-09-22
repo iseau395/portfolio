@@ -1,6 +1,7 @@
 <script lang="ts">
 	import favicon from '$lib/assets/favicon.svg';
     import Header from '$lib/header/Header.svelte';
+    import Sidebar from '$lib/Sidebar.svelte';
 
 	let { children } = $props();
 </script>
@@ -20,14 +21,34 @@
 	:root {
 		font-family: Inter, sans-serif;
 		font-feature-settings: 'liga' 1, 'calt' 1; /* fix for Chrome */
+
+		font-size: 14px;
 	}
 	@supports (font-variation-settings: normal) {
 		:root { font-family: InterVariable, sans-serif; }
+	}
+
+	div {
+		display: flex;
+		flex-direction: row;
+
+		gap: 20px;
+
+		height: calc(100% - 80px);
+	}
+
+	main {
+		overflow-y: scroll;
+		flex-grow: 1;
 	}
 </style>
 
 <Header />
 
-<main>
-{@render children()}
-</main>
+<div>
+	<Sidebar />
+
+	<main>
+	{@render children()}
+	</main>
+</div>
