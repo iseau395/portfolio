@@ -1,4 +1,6 @@
 <script lang="ts">
+    import { resolve } from "$app/paths";
+
     let { title, image, link }: { title: string, image: string, link: string } = $props();
 </script>
 
@@ -46,7 +48,7 @@
     }
 </style>
 
-<a href={link}>
+<a href={resolve(link)}>
     <img src={image} alt={title} />
     <p>{title}</p>
 </a>
