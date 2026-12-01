@@ -73,7 +73,7 @@
     <!-- layer two -->
     <div class="headerlayertwo">
         <!-- Hero Logo -->
-        <a href={resolve("/", {})}>
+        <a href={resolve("")}>
             <img src={logo_svg} alt="COLE JARVI" />
         </a>
 
