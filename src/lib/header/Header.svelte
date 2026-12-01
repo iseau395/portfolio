@@ -1,5 +1,6 @@
 <script lang="ts">
     import logo_svg from "$lib/assets/hero_logo.svg";
+    import Link from "$lib/Link.svelte";
     import Cart from "./CartLink.svelte";
     import Email from "./Email.svelte";
     import Search from "./Search.svelte";
@@ -44,6 +45,8 @@
         height: 100%;
 
         padding-right: 20px;
+
+        container-type: inline-size;
     }
 
     a {
@@ -62,6 +65,8 @@
     <!-- layer one -->
     <div class="headerlayerone">
         <Email />
+        <span style="font-size: 8px; color: #666, user-select: none; -webkit-user-select: none;">|</span>
+        <Link href="https://www.linkedin.com/in/cole-jarvi-93b509312/" text="LinkedIn" external />
     </div>
 
     <!-- layer two -->

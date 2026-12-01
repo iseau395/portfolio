@@ -1,5 +1,5 @@
 <script lang="ts">
-    const { href, text, external = false } = $props<{ href: string, text: string, external?: boolean }>()
+    const { href, text, external = false }: { href: string, text: string, external?: boolean } = $props()
 </script>
 
 {#if external}

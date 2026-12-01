@@ -16,6 +16,8 @@
     a {
         font-size: 16px;
         color: #6c69d7;
+
+        letter-spacing: -0.5px;
         
         font-family: "Jost", sans-serif;
         font-optical-sizing: auto;

@@ -32,14 +32,25 @@
 		display: flex;
 		flex-direction: row;
 
-		gap: 20px;
+		/* gap: 20px; */
 
 		height: calc(100% - 80px);
+
+		container-type: inline-size;
 	}
 
 	main {
 		overflow-y: scroll;
 		flex-grow: 1;
+
+		/* width: 100%; */
+
+        margin-top: 10px;
+        margin-bottom: 10px;
+		/* margin-left: 20px; */
+
+        padding-left: 20px;
+        padding-right: 20px;
 	}
 </style>
 

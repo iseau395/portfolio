@@ -22,6 +22,12 @@
         box-sizing: border-box;
         border-style: none;
     }
+    
+    @container (width < 600px) {
+        div {
+            display: none;
+        }
+    }
 </style>
 
 <div>

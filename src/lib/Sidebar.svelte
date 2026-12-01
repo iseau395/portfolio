@@ -1,7 +1,3 @@
-<script>
-    import Link from "./Link.svelte";
-
-</script>
 <style>
     nav {
         display: flex;
@@ -23,12 +19,17 @@
     }
 
     span {
+		display: block;
+		position: sticky;
+		top: 0;
+
         border-width: 0;
-        border-bottom: 1px;
+        border-bottom: 2px;
         border-style: solid;
         border-color: #6c69d7;
+		background-color: white;
 
-        font-weight: bold;
+        /* font-weight: bold; */
     }
 
     ul {
@@ -36,26 +37,53 @@
 
         display: flex;
         flex-direction: column;
-        gap: 7px;
+        /* gap: 7px; */
 
         list-style-type: none;
 
         padding: 0;
         margin-top: 5px;
     }
+
+    li:hover {
+        background-color: #d9d9ff;
+    }
+    
+    a {
+        display: block;
+        width: 100%;
+        padding-top: 3.5px;
+        padding-bottom: 3.5px;
+
+        text-decoration: none;
+
+        color: #666;
+        /* font-size: 12px; */
+    }
+
+    a:hover {
+        text-decoration: underline;
+    }
+
+    @container (width < 800px) {
+        nav {
+            display: none;
+        }
+    }
 </style>
 
 <nav>
-    <span>Choose a Catagory</span>
+    <span>Choose a Project</span>
     <ul>
-        <li><Link href="/" text="AAA" /></li>
-        <li><Link href="/" text="AAA" /></li>
-        <li><Link href="/" text="AAA" /></li>
-        <li><Link href="/" text="AAA" /></li>
-        <li><Link href="/" text="AAA" /></li>
-        <li><Link href="/" text="AAA" /></li>
-        <li><Link href="/" text="AAA" /></li>
-        <li><Link href="/" text="AAA" /></li>
-        <li><Link href="/" text="AAA" /></li>
+        <li><a href="/baja/rear-gearbox">Baja Gearbox</a></li>
+        <li><a href="/baja/u-joints">Baja U-Joints</a></li>
+        <li><a href="/baja/one-ways">Baja One-Way Bearings</a></li>
+        <li><a href="/baja/brake-rotor">Baja Brake Rotor</a></li>
+        <li><a href="/misc/g-rocket">G-Motor Model Rocket</a></li>
+        <li><a href="/misc/3lb-combat-robot">3lb Combat Robot</a></li>
+        <li><a href="/v5rc/24-25-season">VRC 24-25 Season</a></li>
+        <li><a href="/v5rc/23-24-season">VRC 23-24 Season</a></li>
+        <li><a href="/v5rc/22-23-season">VRC 22-23 Season</a></li>
+        <li><a href="/v5rc/21-22-season">VRC 21-22 Season</a></li>
     </ul>
 </nav>
