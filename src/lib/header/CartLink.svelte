@@ -1,5 +1,9 @@
+<script>
+    import { resolve } from "$app/paths";
+
+</script>
 <div>
-    <a href="/in-progress">
+    <a href={resolve("in-progress")}>
         IN PROGRESS
     </a>
     <span>

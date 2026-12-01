@@ -48,7 +48,8 @@
     }
 </style>
 
-<a href={resolve(link)}>
+
+<a href={resolve(link as any)}>
     <img src={image} alt={title} />
     <p>{title}</p>
 </a>

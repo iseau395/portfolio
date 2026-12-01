@@ -1,6 +1,7 @@
 <script lang="ts">
     import logo_svg from "#lib/assets/hero_logo.svg";
     import Link from "#lib/Link.svelte";
+    import { resolve } from "$app/paths";
     import Cart from "./CartLink.svelte";
     import Email from "./Email.svelte";
     import Search from "./Search.svelte";
@@ -72,7 +73,7 @@
     <!-- layer two -->
     <div class="headerlayertwo">
         <!-- Hero Logo -->
-        <a href="/">
+        <a href={resolve("/", {})}>
             <img src={logo_svg} alt="COLE JARVI" />
         </a>
 

@@ -1,11 +1,13 @@
 <script lang="ts">
+    import { resolve } from "$app/paths";
+
     const { href, text, external = false }: { href: string, text: string, external?: boolean } = $props()
 </script>
 
 {#if external}
 <a {href} target="_blank" rel="noopener noreferrer" >{text}</a>
 {:else}
-<a {href}>{text}</a>
+<a href={resolve(href as any)}>{text}</a>
 {/if}
 
 <style>
