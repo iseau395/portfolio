@@ -1,5 +1,5 @@
 <script lang="ts">
-    import Link from "$lib/Link.svelte";
+    import Link from "#lib/Link.svelte";
 import { onMount } from "svelte";
 
     let email = $state("");

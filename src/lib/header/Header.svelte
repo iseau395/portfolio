@@ -1,6 +1,6 @@
 <script lang="ts">
-    import logo_svg from "$lib/assets/hero_logo.svg";
-    import Link from "$lib/Link.svelte";
+    import logo_svg from "#lib/assets/hero_logo.svg";
+    import Link from "#lib/Link.svelte";
     import Cart from "./CartLink.svelte";
     import Email from "./Email.svelte";
     import Search from "./Search.svelte";

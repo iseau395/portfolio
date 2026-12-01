@@ -1,8 +1,8 @@
 <script lang="ts">
-    import Category from "$lib/main/Category.svelte";
-    import Item from "$lib/main/Item.svelte";
+    import Category from "#lib/main/Category.svelte";
+    import Item from "#lib/main/Item.svelte";
 
-    import image_1 from "$lib/assets/favicon.svg"
+    import image_1 from "#lib/assets/favicon.svg"
 
 </script>
 

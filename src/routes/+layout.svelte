@@ -1,7 +1,7 @@
 <script lang="ts">
-	import favicon from '$lib/assets/favicon.svg';
-    import Header from '$lib/header/Header.svelte';
-    import Sidebar from '$lib/Sidebar.svelte';
+	import favicon from '#lib/assets/favicon.svg';
+    import Header from '#lib/header/Header.svelte';
+    import Sidebar from '#lib/Sidebar.svelte';
 
 	let { children } = $props();
 </script>
