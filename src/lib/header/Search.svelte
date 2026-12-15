@@ -21,6 +21,9 @@
 
         box-sizing: border-box;
         border-style: none;
+
+		background-color: #303030;
+        color: white;
     }
     
     @container (width < 600px) {

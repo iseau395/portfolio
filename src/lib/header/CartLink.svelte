@@ -19,7 +19,7 @@
 
     a {
         font-size: 16px;
-        color: #6c69d7;
+        color: #5956af;
 
         letter-spacing: -0.5px;
         
@@ -44,11 +44,11 @@
         top: -10px;
         left: -6px;
         
-        background-color: rgb(137, 197, 144);
+        background-color: rgb(93, 133, 97);
 		font-family: Inter, sans-serif;
         font-weight: normal;
         font-size: 12px;
-        color: #413db8;
+        color: black;
 
         display: flex;
         align-items: center;

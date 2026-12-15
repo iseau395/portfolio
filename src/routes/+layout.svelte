@@ -1,5 +1,5 @@
 <script lang="ts">
-	import favicon from '#lib/assets/favicon.svg';
+	// import favicon from '#lib/assets/favicon.svg';
     import Header from '#lib/header/Header.svelte';
     import Sidebar from '#lib/Sidebar.svelte';
 
@@ -7,7 +7,14 @@
 </script>
 
 <svelte:head>
-	<link rel="icon" href={favicon} />
+	<title>Cole Jarvi - Portfolio</title>
+	<meta property="og:title" content="Cole Jarvi - Portfolio">
+  	<meta name="description" content="Mechanical Engineering Undergrad at UCLA">
+	<meta property="og:description" content="Mechanical Engineering Undergrad at UCLA">
+	<meta name="robots" content="nosnippet, max-image-preview:none, max-video-preview:0, notranslate, noimageindex">
+
+	<!-- <link rel="icon" href={favicon} /> -->
+	<link rel="icon" href="data:,">
 
 	<link rel="preconnect" href="https://rsms.me/">
 	<link rel="stylesheet" href="https://rsms.me/inter/inter.css">
@@ -23,6 +30,9 @@
 		font-feature-settings: 'liga' 1, 'calt' 1; /* fix for Chrome */
 
 		font-size: 14px;
+		
+		background-color: #292929;
+		color: white;
 	}
 	@supports (font-variation-settings: normal) {
 		:root { font-family: InterVariable, sans-serif; }

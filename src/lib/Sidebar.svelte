@@ -13,7 +13,7 @@
         border: 0;
         border-right: 1px;
         border-style: solid;
-        border-color: rgb(100, 100, 100);
+        border-color: rgb(110, 110, 110);
 
         margin-top: 10px;
         margin-bottom: 10px;
@@ -30,8 +30,8 @@
         border-width: 0;
         border-bottom: 2px;
         border-style: solid;
-        border-color: #6c69d7;
-		background-color: white;
+        border-color: #5956af;
+		background-color: #292929;
 
         /* font-weight: bold; */
     }
@@ -50,7 +50,7 @@
     }
 
     li:hover {
-        background-color: #d9d9ff;
+        background-color: #343462;
     }
     
     a {
@@ -61,7 +61,7 @@
 
         text-decoration: none;
 
-        color: #666;
+        color: #B0B0B0;
         /* font-size: 12px; */
     }
 
@@ -85,6 +85,7 @@
         <li><a href={resolve("baja/brake-rotor")}>Baja Brake Rotor</a></li>
         <li><a href={resolve("misc/g-rocket")}>G-Motor Model Rocket</a></li>
         <li><a href={resolve("misc/3lb-combat-robot")}>3lb Combat Robot</a></li>
+        <li><a href={resolve("misc/custom-pc")}>Custom-Built PC</a></li>
         <li><a href={resolve("v5rc/24-25-season")}>VRC 24-25 Season</a></li>
         <li><a href={resolve("v5rc/23-24-season")}>VRC 23-24 Season</a></li>
         <li><a href={resolve("v5rc/22-23-season")}>VRC 22-23 Season</a></li>

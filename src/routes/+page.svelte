@@ -15,8 +15,8 @@
         border-width: 0;
         border-bottom: 2px;
         border-style: solid;
-        border-color: #6c69d7;
-		background-color: white;
+        border-color: #5956af;
+		background-color: #292929;
 
         /* font-weight: bold; */
     }
@@ -25,6 +25,7 @@
         display: flex;
         flex-wrap: wrap;
         margin-bottom: 5px;
+        margin-left: 2px;
     }
 </style>
 
@@ -48,6 +49,7 @@
     <div>
         <Item title="G-Motor Model Rocket" image={image_1} link="misc/g-rocket"/>
         <Item title="3lb Combat Robot" image={image_1} link="misc/3lb-combat-robot"/>
+        <Item title="Custom-Built PC" image={image_1} link="misc/custom-pc"/>
     </div>
 </Category>
 <Category title="VRC Competitive Robotics">

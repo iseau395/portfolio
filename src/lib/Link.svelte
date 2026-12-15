@@ -14,7 +14,7 @@
     a {
         text-decoration: none;
 
-        color: #666;
+        color: #B0B0B0;
         /* font-size: 12px; */
     }
 

@@ -18,7 +18,7 @@
         border: 0;
         border-bottom: 2px;
         border-style: solid;
-        border-color: #6c69d7;
+        border-color: #5956af;
 
         display: flex;
         flex-direction: column;

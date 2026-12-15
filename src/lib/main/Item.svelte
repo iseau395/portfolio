@@ -27,16 +27,18 @@
 
         border: 1px;
         border-style: solid;
-        border-color: #C0C0C0;
+        border-color: #808080;
+
+        z-index: -1;
     }
 
     a:hover img {
-        background-color: #d9d9ff;
+        background-color: #343462;
     }
 
     p {
         margin: 5px;
-        color: #606060;
+        color: #B0B0B0;
 
         height: 2em;
 
@@ -44,7 +46,7 @@
     }
 
     a:hover p {
-        color: black;
+        color: white;
     }
 </style>
 
