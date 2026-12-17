@@ -50,7 +50,7 @@
     }
 
     li:hover {
-        background-color: #343462;
+        background-color: var(--background-color);
     }
     
     a {
@@ -61,7 +61,7 @@
 
         text-decoration: none;
 
-        color: #B0B0B0;
+        color: var(--subtext-color);
         /* font-size: 12px; */
     }
 

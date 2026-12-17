@@ -19,7 +19,7 @@
 
     a {
         font-size: 16px;
-        color: #5956af;
+        color: var(--accent-color);
 
         letter-spacing: -0.5px;
         

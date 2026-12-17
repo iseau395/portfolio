@@ -26,12 +26,17 @@
 
 <style>
 	:root {
+		--background-color: #292929;
+		--accent-color: #6f6de4;
+		--subtext-color: #CCCCCC;
+
+
 		font-family: Inter, sans-serif;
 		font-feature-settings: 'liga' 1, 'calt' 1; /* fix for Chrome */
 
 		font-size: 14px;
 		
-		background-color: #292929;
+		background-color: var(--background-color);
 		color: white;
 	}
 	@supports (font-variation-settings: normal) {

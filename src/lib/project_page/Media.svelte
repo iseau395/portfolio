@@ -23,7 +23,7 @@
         contain: inline-size;
         max-width: 100%;
 
-        color: #CCCCCC;
+        color: var(--subtext-color);
     }
 </style>
 

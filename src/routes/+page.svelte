@@ -2,7 +2,10 @@
     import Category from "#lib/main/Category.svelte";
     import Item from "#lib/main/Item.svelte";
 
-    import image_1 from "#lib/assets/favicon.svg"
+    import image_1 from "#lib/assets/favicon.svg?enhanced";
+
+    import thumbnail_g_rocket from "#lib/assets/g-rocket/thumbnail.png?enhanced"
+    import thumbnail_combat_robot from "#lib/assets/combat-robot/thumbnail.png?enhanced"
 
 </script>
 
@@ -15,8 +18,8 @@
         border-width: 0;
         border-bottom: 2px;
         border-style: solid;
-        border-color: #5956af;
-		background-color: #292929;
+        border-color: var(--accent-color);
+		background-color: var(--background-color);
 
         /* font-weight: bold; */
     }
@@ -47,8 +50,8 @@
 <Category title="Miscellaneous Projects">
     <!-- <strong>Baja</strong> -->
     <div>
-        <Item title="G-Motor Model Rocket" image={image_1} link="misc/g-rocket"/>
-        <Item title="3lb Combat Robot" image={image_1} link="misc/3lb-combat-robot"/>
+        <Item title="G-Motor Model Rocket" image={thumbnail_g_rocket} link="misc/g-rocket"/>
+        <Item title="3lb Combat Robot" image={thumbnail_combat_robot} link="misc/3lb-combat-robot"/>
         <Item title="Custom-Built PC" image={image_1} link="misc/custom-pc"/>
     </div>
 </Category>
