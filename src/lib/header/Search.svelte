@@ -26,7 +26,7 @@
         color: white;
     }
     
-    @container (width < 600px) {
+    @container (width < 650px) {
         div {
             display: none;
         }

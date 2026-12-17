@@ -50,7 +50,9 @@
 	}
 
 	main {
-		overflow-y: scroll;
+		overflow-y: auto;
+		scrollbar-width: thin;
+		scrollbar-color: rgba(179, 179, 179, 0.4) transparent;
 		flex-grow: 1;
 
 		/* width: 100%; */
@@ -61,6 +63,16 @@
 
         padding-left: 20px;
         padding-right: 20px;
+	}
+
+	main::-webkit-scrollbar {
+		width: 8px;
+		height: 8px;
+		background: transparent;
+	}
+
+	main::-webkit-scrollbar-track {
+		background: transparent;
 	}
 </style>
 

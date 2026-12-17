@@ -32,7 +32,7 @@
         justify-content: right;
         gap: 20px;
 
-        height: 75%;
+        height: 23px;
         /* padding-bottom: 7px; */
         padding-left: 20px;
         padding-right: 20px;
@@ -43,7 +43,7 @@
         justify-content: space-between;
         align-items: center;
 
-        height: 100%;
+        height: 34px;
 
         padding-right: 20px;
 

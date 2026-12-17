@@ -6,7 +6,7 @@
     nav {
         display: flex;
         flex-direction: column;
-        overflow-y: scroll;
+        overflow-y: auto;
 
         width: 170px;
         /* height: 100%; */
@@ -69,7 +69,7 @@
         text-decoration: underline;
     }
 
-    @container (width < 800px) {
+    @container (width < 960px) {
         nav {
             display: none;
         }

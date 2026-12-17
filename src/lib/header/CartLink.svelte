@@ -44,11 +44,11 @@
         top: -10px;
         left: -6px;
         
-        background-color: rgb(93, 133, 97);
+        background-color: rgb(68, 139, 76);
 		font-family: Inter, sans-serif;
         font-weight: normal;
         font-size: 12px;
-        color: black;
+        color: #DDDDFF;
 
         display: flex;
         align-items: center;
