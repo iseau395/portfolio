@@ -2,7 +2,7 @@
     import "inter-ui/inter-latin.css";
     import "inter-ui/inter-variable-latin.css";
 
-	// import favicon from '#lib/assets/favicon.svg';
+	import favicon from '#lib/assets/favicon.svg';
     import Header from '#lib/header/Header.svelte';
     import Sidebar from '#lib/Sidebar.svelte';
 
@@ -16,8 +16,8 @@
 	<meta property="og:description" content="Mechanical Engineering Undergrad at UCLA">
 	<meta name="robots" content="nosnippet, max-image-preview:none, max-video-preview:0, notranslate, noimageindex">
 
-	<!-- <link rel="icon" href={favicon} /> -->
-	<link rel="icon" href="data:,">
+	<link rel="icon" href={favicon} />
+	<!-- <link rel="icon" href="data:,"> -->
 </svelte:head>
 
 <style>

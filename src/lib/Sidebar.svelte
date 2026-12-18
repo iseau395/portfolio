@@ -85,7 +85,7 @@
         <li><a href={resolve("baja/brake-rotor")}>Baja Brake Rotor</a></li>
         <li><a href={resolve("misc/g-rocket")}>G-Motor Model Rocket</a></li>
         <li><a href={resolve("misc/3lb-combat-robot")}>3lb Combat Robot</a></li>
-        <li><a href={resolve("misc/custom-pc")}>Custom-Built PC</a></li>
+        <!-- <li><a href={resolve("misc/custom-pc")}>Custom-Built PC</a></li> -->
         <!-- <li><a href={resolve("v5rc/24-25-season")}>VRC 24-25 Season</a></li>
         <li><a href={resolve("v5rc/23-24-season")}>VRC 23-24 Season</a></li>
         <li><a href={resolve("v5rc/22-23-season")}>VRC 22-23 Season</a></li>

@@ -7,7 +7,7 @@
         IN PROGRESS
     </a>
     <span>
-        5
+        2
     </span>
 </div>
 
