@@ -34,6 +34,7 @@
         src_raw={cad_transparent_raw}
         width={1784}
         height={906}
+        max_width=600px
         caption="A screenshot of the SolidWorks assembly, with some parts made transparent"
     />
 </div>
@@ -87,6 +88,7 @@
         src_raw={tail_raw}
         width={3024}
         height={4032}
+        max_width=250px
         caption="The tail fresh off the printer. The end of the tail tapers in slightly, which is known as a &quot;boat tail.&quot; This reduces the
                  pressure wake behind the rocket and thus reduces drag."
     />

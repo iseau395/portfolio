@@ -4,7 +4,8 @@
 
     import image_1 from "#lib/assets/favicon.svg";
     
-    import thumbnail_brake_rotor from "#lib/assets/baja/brake_rotor_thumbnail.webp"
+    import thumbnail_one_way from "#lib/assets/baja-2526/one_way_thumbnail.webp"
+    import thumbnail_brake_rotor from "#lib/assets/baja-2526/brake_rotor_thumbnail.webp"
 
     import thumbnail_g_rocket from "#lib/assets/g-rocket/thumbnail.webp"
     import thumbnail_combat_robot from "#lib/assets/combat-robot/thumbnail.webp"
@@ -45,7 +46,7 @@
     </div>
     <strong>2025&ndash;26 &mdash; General Member</strong>
     <div>
-        <Item title="One-Way Bearing Test" alt="One-way bearing thumbnail"  image={image_1} link="baja/one-ways"/>
+        <Item title="One-Way Bearing Test" alt="One-way bearing thumbnail"  image={thumbnail_one_way} link="baja/one-ways"/>
         <Item title="Optimized Brake Rotor" alt="Brake rotor thumbnail"  image={thumbnail_brake_rotor} link="baja/brake-rotor"/>
     </div>
 </Category>
@@ -56,11 +57,11 @@
         <Item title="Custom-Built PC" alt="PC thumbnail"  image={image_1} link="misc/custom-pc"/>
     </div>
 </Category>
-<Category title="VRC Competitive Robotics (High School)">
+<!-- <Category title="VRC Competitive Robotics (High School)">
     <div>
         <Item title="24-25 Season" alt="Vex 24-25 thumbnail"  image={image_1} link="v5rc/24-25-season"/>
         <Item title="23-24 Season" alt="Vex 23-24 thumbnail"  image={image_1} link="v5rc/23-24-season"/>
         <Item title="22-23 Season" alt="Vex 22-23 thumbnail"  image={image_1} link="v5rc/22-23-season"/>
         <Item title="21-22 Season" alt="Vex 21-22 thumbnail"  image={image_1} link="v5rc/21-22-season"/>
     </div>
-</Category>
+</Category> -->

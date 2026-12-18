@@ -20,7 +20,7 @@
 <!-- svelte-ignore css_unused_selector -->
 <style>
     enhanced\:img {
-        width: auto;
+        /* width: auto; */
         height: auto;
 
         max-width: 100%;
