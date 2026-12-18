@@ -30,8 +30,8 @@
         border-width: 0;
         border-bottom: 2px;
         border-style: solid;
-        border-color: #5956af;
-		background-color: #292929;
+        border-color: var(--accent-color);
+		background-color: var(--background-color);
 
         /* font-weight: bold; */
     }
