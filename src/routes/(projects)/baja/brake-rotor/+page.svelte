@@ -1,15 +1,14 @@
 <script lang="ts">
     import Image from "#lib/project_page/Image.svelte";
-    import Video from "#lib/project_page/Video.svelte";
 
-    import brake_rotor from "#lib/assets/baja/brake_rotor.png?enhanced"
-    import brake_rotor_full from "#lib/assets/baja/brake_rotor.png"
+    import brake_rotor from "#lib/assets/baja-2526/brake_rotor.png?enhanced"
+    import brake_rotor_full from "#lib/assets/baja-2526/brake_rotor.png"
 
-    import brake_rotor_fea from "#lib/assets/baja/brake_rotor_fea.png?enhanced"
-    import brake_rotor_fea_full from "#lib/assets/baja/brake_rotor_fea.png"
+    import brake_rotor_fea from "#lib/assets/baja-2526/brake_rotor_fea.png?enhanced"
+    import brake_rotor_fea_full from "#lib/assets/baja-2526/brake_rotor_fea.png"
 
-    import brake_rotor_top_study from "#lib/assets/baja/brake_rotor_top_study.png?enhanced"
-    import brake_rotor_top_study_full from "#lib/assets/baja/brake_rotor_top_study.png"
+    import brake_rotor_top_study from "#lib/assets/baja-2526/brake_rotor_top_study.png?enhanced"
+    import brake_rotor_top_study_full from "#lib/assets/baja-2526/brake_rotor_top_study.png"
 </script>
 
 <style>
