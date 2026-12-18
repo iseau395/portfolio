@@ -1,4 +1,7 @@
 <script lang="ts">
+    import "inter-ui/inter-latin.css";
+    import "inter-ui/inter-variable-latin.css";
+
 	// import favicon from '#lib/assets/favicon.svg';
     import Header from '#lib/header/Header.svelte';
     import Sidebar from '#lib/Sidebar.svelte';
@@ -15,13 +18,6 @@
 
 	<!-- <link rel="icon" href={favicon} /> -->
 	<link rel="icon" href="data:,">
-
-	<link rel="preconnect" href="https://rsms.me/">
-	<link rel="stylesheet" href="https://rsms.me/inter/inter.css">
-
-	<link rel="preconnect" href="https://fonts.googleapis.com">
-	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
-	<link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
 </svelte:head>
 
 <style>
@@ -30,8 +26,7 @@
 		--accent-color: #6f6de4;
 		--subtext-color: #CCCCCC;
 
-
-		font-family: Inter, sans-serif;
+		font-family: Inter, system-ui, sans-serif;
 		font-feature-settings: 'liga' 1, 'calt' 1; /* fix for Chrome */
 
 		font-size: 14px;
@@ -40,7 +35,7 @@
 		color: white;
 	}
 	@supports (font-variation-settings: normal) {
-		:root { font-family: InterVariable, sans-serif; }
+		:root { font-family: InterVariable, system-ui, sans-serif; }
 	}
 
 	div {

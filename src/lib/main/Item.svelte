@@ -1,8 +1,12 @@
 <script lang="ts">
-    import type { Picture } from "@sveltejs/enhanced-img";
     import { resolve } from "$app/paths";
 
-    let { title, image, link }: { title: string, image: Picture, link: string } = $props();
+    const { title, image, link, alt }: {
+        title: string,
+        image: string,
+        link: string,
+        alt: string
+    } = $props();
 </script>
 
 <style>
@@ -36,7 +40,7 @@
         overflow: hidden;
     }
     
-    enhanced\:img {
+    img {
         position: relative;
 
         margin: 0;
@@ -72,7 +76,7 @@
 
 <a href={resolve(link as any)}>
     <div>
-        <enhanced:img src={image} alt={title} />
+        <img src={image} alt={alt} />
     </div>
     <span>{title}</span>
 </a>

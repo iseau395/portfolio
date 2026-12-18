@@ -23,10 +23,10 @@
 
         letter-spacing: -0.5px;
         
-        font-family: "Jost", sans-serif;
-        font-optical-sizing: auto;
+        /* font-family: "Jost", sans-serif;
+        font-optical-sizing: auto; */
         font-weight: bold;
-        font-style: normal;
+        /* font-style: normal; */
 
         text-decoration: none;
     }

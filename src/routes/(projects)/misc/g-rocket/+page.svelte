@@ -50,7 +50,7 @@
         src_raw={assembled_raw}
         width={3024}
         height={4032}
-        caption="A test fit of the rocket before epoxying everything together. The nose was later painted gold."
+        caption="A test fit before applying epoxy. The nose was later painted gold."
     />
     <Video
         mp4={launch_mp4}
