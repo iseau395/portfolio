@@ -11,13 +11,6 @@
     import brake_rotor_top_study_full from "#lib/assets/baja-2526/brake_rotor_top_study.png"
 </script>
 
-<style>
-    div {
-        display: flex;
-        gap: 20px;
-    }
-</style>
-
 <h1>Baja SAE Brake Rotor</h1>
 
 <div>

@@ -1,4 +1,36 @@
-p {
-    font-size: 12pt;
-    text-indent: 2em;
+main {
+    p, ul {
+        font-size: 12pt;
+        line-height: 1.6;
+    }
+
+    p {
+        text-indent: 2em;
+    }
+    p.no-indent {
+        text-indent: 0;
+    }
+
+    a {
+        color: var(--subtext-color);
+    }
+    a:hover {
+        color: white;
+    }
+
+    ul {
+        list-style-type: "- ";
+    }
+
+    div {
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+    }
+    div.space-between {
+        justify-content: space-between;
+    }
+    div.vertical {
+        flex-direction: column;
+    }
 }

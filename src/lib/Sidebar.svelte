@@ -8,7 +8,7 @@
         flex-direction: column;
         overflow-y: auto;
 
-        width: 170px;
+        width: 270px;
         /* height: 100%; */
         border: 0;
         border-right: 1px;
@@ -79,7 +79,7 @@
 <nav>
     <span>Choose a Project</span>
     <ul>
-        <li><a href={resolve("baja/rear-gearbox")}>Baja Gearbox</a></li>
+        <li><a href={resolve("baja/rear-gearbox")}>Baja Rear Gearbox</a></li>
         <li><a href={resolve("baja/u-joints")}>Baja U-Joints</a></li>
         <li><a href={resolve("baja/one-ways")}>Baja One-Way Bearings</a></li>
         <li><a href={resolve("baja/brake-rotor")}>Baja Brake Rotor</a></li>

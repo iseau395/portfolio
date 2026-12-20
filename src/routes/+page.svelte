@@ -1,15 +1,14 @@
 <script lang="ts">
     import Category from "#lib/main/Category.svelte";
     import Item from "#lib/main/Item.svelte";
-
-    import image_1 from "#lib/assets/favicon.svg";
     
+    import thumbnail_rgb from "#lib/assets/baja-2627/rgb_thumbnail.webp"
+    import thumbnail_u_joint from "#lib/assets/baja-2627/u_joint_thumbnail.webp"
     import thumbnail_one_way from "#lib/assets/baja-2526/one_way_thumbnail.webp"
     import thumbnail_brake_rotor from "#lib/assets/baja-2526/brake_rotor_thumbnail.webp"
 
     import thumbnail_g_rocket from "#lib/assets/g-rocket/thumbnail.webp"
     import thumbnail_combat_robot from "#lib/assets/combat-robot/thumbnail.webp"
-
 </script>
 
 <style>
@@ -29,7 +28,11 @@
 
     div {
         display: flex;
+        justify-content: left;
         flex-wrap: wrap;
+        gap: 10px;
+
+        margin-top: 8px;
         margin-bottom: 5px;
         margin-left: 2px;
     }
@@ -41,8 +44,8 @@
 <Category title="Bruin Racing Baja SAE" first>
     <strong>2026&ndash;27 &mdash; Rear Gearbox Project Engineer</strong>
     <div>
-        <Item title="Rear Gearbox" alt="Rear gearbox thumbnail" image={image_1} link="baja/rear-gearbox"/>
-        <Item title="U-Joints and Halfshafts" alt="U-joint thumbnail"  image={image_1} link="baja/u-joints"/>
+        <Item title="Rear Gearbox" alt="Rear gearbox thumbnail" image={thumbnail_rgb} link="baja/rear-gearbox"/>
+        <Item title="U-Joints and Halfshafts" alt="U-joint thumbnail"  image={thumbnail_u_joint} link="baja/u-joints"/>
     </div>
     <strong>2025&ndash;26 &mdash; General Member</strong>
     <div>

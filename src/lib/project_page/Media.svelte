@@ -1,10 +1,11 @@
 <script lang="ts">
     import type { Snippet } from "svelte";
 
-    const { children, caption, max_width = "100%" }: {
+    const { children, caption, max_width = "100%", no_margin = false }: {
         children: Snippet<[]>,
         caption?: string,
-        max_width?: string
+        max_width?: string,
+        no_margin?: boolean,
     } = $props()
 </script>
 
@@ -27,7 +28,7 @@
     }
 </style>
 
-<figure style="max-width: {max_width}">
+<figure style="max-width: {max_width}; {no_margin ? "margin: 0;" : ""}">
     {@render children()}
     {#if caption}
     <figcaption>{caption}</figcaption>

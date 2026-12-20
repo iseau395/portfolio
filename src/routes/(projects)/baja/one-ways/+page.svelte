@@ -17,13 +17,6 @@
     import one_way_cam_full from "#lib/assets/baja-2526/one_way_cam.png"
 </script>
 
-<style>
-    div {
-        display: flex;
-        gap: 20px;
-    }
-</style>
-
 <h1>One Way Bearing Destructive Test</h1>
 <div>
     <Image

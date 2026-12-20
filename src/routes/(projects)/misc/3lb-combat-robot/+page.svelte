@@ -19,13 +19,6 @@
     import match_video_webm from "#lib/assets/combat-robot/match_video.webm"
 </script>
 
-<style>
-    div {
-        display: flex;
-        gap: 20px;
-    }
-</style>
-
 <h1>3lb Combat Robot</h1>
 <div>
     <Image

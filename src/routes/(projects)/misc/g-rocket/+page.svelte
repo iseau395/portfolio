@@ -19,13 +19,6 @@
     import tail_slicer_raw from "#lib/assets/g-rocket/tail_slicer.webp"
 </script>
 
-<style>
-    div {
-        display: flex;
-        gap: 20px;
-    }
-</style>
-
 <h1>Solid G-Motor Model Rocket</h1>
 
 <div>

@@ -30,9 +30,9 @@
         height: auto;
         aspect-ratio: 1 / 1;
 
-        border: 1px;
+        border: 2px;
         border-style: solid;
-        border-color: #808080;
+        border-color: #505050;
 
         display: flex;
         justify-content: center;

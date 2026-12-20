@@ -2,14 +2,15 @@
     import type { Picture } from "@sveltejs/enhanced-img";
     import Media from "./Media.svelte";
 
-    const { src, src_raw, alt, caption, max_width, width, height }: {
+    const { src, src_raw, alt, caption, max_width, width, height, no_margin = false }: {
         src: Picture,
         src_raw?: string,
         alt?: string,
         caption?: string,
         max_width?: string,
         width?: number,
-        height?: number
+        height?: number,
+        no_margin?: boolean
     } = $props()
 
     const zoomable = $derived(src_raw != undefined);
@@ -71,7 +72,7 @@
     }
 </style>
 
-<Media caption={caption} max_width={max_width}>
+<Media caption={caption} max_width={max_width} no_margin={no_margin}>
     <!-- svelte-ignore a11y_click_events_have_key_events -->
     <!-- svelte-ignore a11y_no_static_element_interactions -->
     <!-- svelte-ignore a11y_no_noninteractive_element_interactions -->
