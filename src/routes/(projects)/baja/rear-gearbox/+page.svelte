@@ -14,6 +14,7 @@
     <Image
         image={m.rgb_render}
         max_width=480px
+        alt="A render of the Rear Gearbox"
         high_priority
     />
 </div>
@@ -52,6 +53,7 @@
             image={m.rgb_right}
             max_width=400px
             no_margin={true}
+            alt="A screenshot of the SolidWorks assembly"
         />
     </div>
     {/if}
@@ -61,12 +63,14 @@
 <div class={is_desktop ? "" : "vertical"}>
     <Image
         image={m.rgb_layout}
+        alt="A screenshot of potential gearbox layouts"
         caption="A couple different potential gearbox layouts in a SolidWorks sketch I made. We ended up going with the pink one because it gave the most
                  space between our U-Joints and our transmission"
     />
     <Image
         image={m.rgb_weight_table}
         max_width=300px
+        alt="A table showing the weights of different components"
         caption="Weight comparison between the previous car and the current one for all the parts I designed"
     />
 </div>
@@ -97,6 +101,7 @@
     <Image
         image={m.rgb_input_fea}
         max_width=600px
+        alt="A screenshot FEA results"
         caption="FEA result of the input shaft max load case (units=KSI). Passes 1.5 FOS with 7.5% margin"
     />
 </div>
@@ -104,10 +109,12 @@
 <div>
     <Image
         image={m.rgb_input}
+        alt="A screenshot of a cross-section in SolidWorks"
         caption="Cross section of the input shaft and surrounding assembly"
     />
     <Image
         image={m.rgb_integration}
+        alt="A screenshot of the gearbox in the full car"
         caption="The rear gearbox in the full car assembly."
     />
 </div>

@@ -25,6 +25,7 @@
 <div>
     <Image
         image={m.assembled}
+        alt="A photo of the rocket"
         caption="A test fit before applying epoxy. The nose was later painted gold."
     />
     <Video
@@ -54,11 +55,13 @@
     <Image
         image={m.tail}
         max_width=250px
+        alt="A photo of the 3D-printed tail"
         caption="The tail fresh off the printer. The end of the tail tapers in slightly, which is known as a &quot;boat tail.&quot; This reduces the
                  pressure wake behind the rocket and thus reduces drag."
     />
     <Image
         image={m.tail_slicer}
+        alt="A screenshot the tail in OrcaSlicer"
         caption="The tail getting prepared for 3D Printing using Orca Slicer. The thickness of some features (like the boat tail walls) were reduced to
                  the minimum that Orca Slicer would print cleanly, reducing the overall weight."
     />

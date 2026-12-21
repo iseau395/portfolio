@@ -9,6 +9,7 @@
 <div>
     <Image
         image={m.fully_assembled}
+        alt="A photo of the assembled robot"
         caption="A picture of the fully assembled robot, right before our first match"
         high_priority
     />
@@ -33,6 +34,7 @@
     <Image
         image={m.solidworks_transparent}
         max_width=500px
+        alt="A screenshot of the SolidWorks assembly"
         caption="The SolidWorks model with some of the chassis made transparent to see inside. It looks like there's a lot of empty space,
                  but it was almost completely full of electronics by the end of assembly"
     />
@@ -47,6 +49,7 @@
 <div>
     <Image
         image={m.solidworks_weapon_section}
+        alt="A photo of a SolidWorks cross-section"
         caption="A cross-section of the weapon assembly. Black is 3D Printed, the core is aluminum, and the rest is steel."
     />
     <Video
@@ -66,6 +69,7 @@
     <Video
         video={m.match_video}
         max_width=600px
+        alt="A match video"
         caption="A video of one of our matches. After a couple taps we get a huge hit on our opponent, completely destroying their robot and winning the match."
     />
 </div>

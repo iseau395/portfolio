@@ -10,6 +10,7 @@
     <Image
         image={m.brake_rotor}
         max_width=480px
+        alt="Screenshot of the brake rotor"
         high_priority
     />
 </div>
@@ -28,10 +29,12 @@
 <div>
     <Image
         image={m.brake_rotor_top_study}
+        alt="Topology optimization result"
         caption="The result of one of many topology optimization studies I ran. I used this as a basis for the rest of the design."
     />
     <Image
         image={m.brake_rotor_fea}
+        alt="FEA result"
         caption="The final stress distribution outputed by SolidWorks Simulation."
     />
 </div>

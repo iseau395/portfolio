@@ -34,6 +34,7 @@
     <Image
         image={m.one_way_assem}
         max_width=500px
+        alt="The full SolidWorks assembly"
         caption="The full SolidWorks assembly. The position of the jack is adjustable depending on how much torque needs to be applied"
     />
 </div>
@@ -41,10 +42,12 @@
 <div>
     <Image
         image={m.one_way_section}
+        alt="Screenshot of cross section"
         caption="Cross section of the bearing assembly and support"
     />
     <Image
         image={m.one_way_support_fea}
+        alt="Screenshot of FEA result"
         caption="FEA result for the support based on the estimated torque necessary to break the bearings"
     />
 </div>
@@ -60,10 +63,12 @@
     <Image
         image={m.one_way_cnc}
         max_width=400px
-        caption="One of the parts getting milled in the CNC"
+        alt="Photo of part being milled"
+        caption="One of the parts being milled in the CNC"
     />
     <Image
         image={m.one_way_cam}
+        alt="Screenshot of CAM toolpath"
         caption="One of the toolpaths in Fusion CAM"
     />
 </div>
