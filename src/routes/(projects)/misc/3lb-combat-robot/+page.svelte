@@ -2,33 +2,17 @@
     import Image from "#lib/project_page/Image.svelte";
     import Video from "#lib/project_page/Video.svelte";
 
-    import first_spin_up_mp4 from "#lib/assets/combat-robot/first_spin_up.mp4"
-    import first_spin_up_webm from "#lib/assets/combat-robot/first_spin_up.webm"
-
-    import fully_assembled from "#lib/assets/combat-robot/fully_assembled.jpeg?enhanced"
-    import fully_assembled_raw from "#lib/assets/combat-robot/fully_assembled.jpeg"
-    import solidworks_assem from "#lib/assets/combat-robot/solidworks_assem.png?enhanced"
-    import solidworks_assem_raw from "#lib/assets/combat-robot/solidworks_assem.png"
-
-    import solidworks_transparent from "#lib/assets/combat-robot/solidworks_transparent.webp?enhanced"
-    import solidworks_transparent_raw from "#lib/assets/combat-robot/solidworks_transparent.webp"
-    import solidworks_weapon_section from "#lib/assets/combat-robot/solidworks_weapon_section.webp?enhanced"
-    import solidworks_weapon_section_raw from "#lib/assets/combat-robot/solidworks_weapon_section.webp"
-
-    import match_video_mp4 from "#lib/assets/combat-robot/match_video.mp4"
-    import match_video_webm from "#lib/assets/combat-robot/match_video.webm"
+    import * as m from "#lib/assets/combat-robot/index.js"
 </script>
 
 <h1>3lb Combat Robot</h1>
 <div>
     <Image
-        src={fully_assembled}
-        src_raw={fully_assembled_raw}
+        image={m.fully_assembled}
         caption="A picture of the fully assembled robot, right before our first match"
     />
     <Image
-        src={solidworks_assem}
-        src_raw={solidworks_assem_raw}
+        image={m.solidworks_assem}
         caption="A screenshot of the full SolidWorks assembly"
     />
 </div>
@@ -45,8 +29,7 @@
 <h2>Chassis</h2>
 <div>
     <Image
-        src={solidworks_transparent}
-        src_raw={solidworks_transparent_raw}
+        image={m.solidworks_transparent}
         max_width=500px
         caption="The SolidWorks model with some of the chassis made transparent to see inside. It looks like there's a lot of empty space,
                  but it was almost completely full of electronics by the end of assembly"
@@ -61,15 +44,11 @@
 <h2>Weapon</h2>
 <div>
     <Image
-        src={solidworks_weapon_section}
-        src_raw={solidworks_weapon_section_raw}
+        image={m.solidworks_weapon_section}
         caption="A cross-section of the weapon assembly. Black is 3D Printed, the core is aluminum, and the rest is steel."
     />
     <Video
-        mp4={first_spin_up_mp4}
-        webm={first_spin_up_webm}
-        width={1080}
-        height={1920}
+        video={m.first_spin_up}
         max_width=225px
         caption="The first time we spun up the weapon."
     />
@@ -83,10 +62,7 @@
 <h2>Results</h2>
 <div>
     <Video
-        mp4={match_video_mp4}
-        webm={match_video_webm}
-        width={1080}
-        height={1920}
+        video={m.match_video}
         max_width=600px
         caption="A video of one of our matches. After a couple taps we get a huge hit on our opponent, completely destroying their robot and winning the match."
     />

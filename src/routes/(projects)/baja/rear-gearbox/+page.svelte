@@ -1,8 +1,6 @@
 <script lang="ts">
     import Image from "#lib/project_page/Image.svelte";
-
-    import * as media from "#lib/assets/baja-2627/index.js"
-    import Link from "#lib/Link.svelte";
+    import * as m from "#lib/assets/baja-2627/index.js"
 
     let innerWidth = $state(0);
     let is_desktop = $derived(innerWidth > 700);
@@ -14,10 +12,7 @@
 
 <div>
     <Image
-        src={media.rgb_render.enhanced}
-        src_raw={media.rgb_render.path}
-        width={media.rgb_render.width}
-        height={media.rgb_render.height}
+        image={m.rgb_render}
         max_width=480px
     />
 </div>
@@ -31,7 +26,12 @@
 <div class="space-between">
     <ul>
         <li>CAD in SolidWorks</li>
-        <li>FEA in SolidWorks Simulation</li>
+        <li>FEA in SolidWorks Simulation
+            <ul>
+                <li>3 housing load cases</li>
+                <li>3 shafts, one with 2 load cases</li>
+            </ul>
+        </li>
         <li>Built spreadsheets and calculators
             <ul>
                 <li>Bearing static/dynamic loads</li>
@@ -48,10 +48,7 @@
     {#if innerWidth > 1000}
     <div class="vertical">
         <Image
-            src={media.rgb_right.enhanced}
-            src_raw={media.rgb_right.path}
-            width={media.rgb_right.width}
-            height={media.rgb_right.height}
+            image={m.rgb_right}
             max_width=400px
             no_margin={true}
         />
@@ -62,18 +59,12 @@
 <h2>Results/Improvements</h2>
 <div class={is_desktop ? "" : "vertical"}>
     <Image
-        src={media.rgb_layout.enhanced}
-        src_raw={media.rgb_layout.path}
-        width={media.rgb_layout.width}
-        height={media.rgb_layout.height}
+        image={m.rgb_layout}
         caption="A couple different potential gearbox layouts in a SolidWorks sketch I made. We ended up going with the pink one because it gave the most
                  space between our U-Joints and our transmission"
     />
     <Image
-        src={media.rgb_weight_table.enhanced}
-        src_raw={media.rgb_weight_table.path}
-        width={media.rgb_weight_table.width}
-        height={media.rgb_weight_table.height}
+        image={m.rgb_weight_table}
         max_width=300px
         caption="Weight comparison between the previous car and the current one for all the parts I designed"
     />
@@ -103,10 +94,7 @@
 <h2>Media</h2>
 <div class={is_desktop ? "" : "vertical"}>
     <Image
-        src={media.rgb_input_fea.enhanced}
-        src_raw={media.rgb_input_fea.path}
-        width={media.rgb_input_fea.width}
-        height={media.rgb_input_fea.height}
+        image={m.rgb_input_fea}
         max_width=600px
         caption="FEA result of the input shaft max load case (units=KSI). Passes 1.5 FOS with 7.5% margin"
     />
@@ -114,17 +102,11 @@
 <br />
 <div>
     <Image
-        src={media.rgb_input.enhanced}
-        src_raw={media.rgb_input.path}
-        width={media.rgb_input.width}
-        height={media.rgb_input.height}
+        image={m.rgb_input}
         caption="Cross section of the input shaft and surrounding assembly"
     />
     <Image
-        src={media.rgb_integration.enhanced}
-        src_raw={media.rgb_integration.path}
-        width={media.rgb_integration.width}
-        height={media.rgb_integration.height}
+        image={m.rgb_integration}
         caption="The rear gearbox in the full car assembly."
     />
 </div>

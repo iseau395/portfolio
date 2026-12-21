@@ -1,69 +1,24 @@
-export const rgb_input_fea = {
-    path: (await import("./rgb_input_fea.png")).default,
-    enhanced: (await import("./rgb_input_fea.png?enhanced")).default,
-    width: 1511,
-    height: 782
-}
+import { make_image } from "#lib/project_page/media_file.js"
 
-export const rgb_input = {
-    path: (await import("./rgb_input.png")).default,
-    enhanced: (await import("./rgb_input.png?enhanced")).default,
-    width: 1085,
-    height: 712
-}
+// -----------------------------
+//           RGB Media
+// -----------------------------
 
-export const rgb_integration = {
-    path: (await import("./rgb_integration.png")).default,
-    enhanced: (await import("./rgb_integration.png?enhanced")).default,
-    width: 807,
-    height: 786
-}
+export const rgb_input_fea = await make_image("baja-2627/rgb_input_fea", 1511, 782);
+export const rgb_input = await make_image("baja-2627/rgb_input", 1085, 712);
+export const rgb_integration = await make_image("baja-2627/rgb_integration", 807, 786);
+export const rgb_layout = await make_image("baja-2627/rgb_layout", 1277, 512);
+export const rgb_left = await make_image("baja-2627/rgb_left", 1283, 733);
+export const rgb_output = await make_image("baja-2627/rgb_output", 864, 761);
+export const rgb_render = await make_image("baja-2627/rgb_render", 1398, 1080);
+export const rgb_right = await make_image("baja-2627/rgb_right", 1168, 745);
+export const rgb_weight_table = await make_image("baja-2627/rgb_weight_table", 627, 575);
 
-export const rgb_layout = {
-    path: (await import("./rgb_layout.png")).default,
-    enhanced: (await import("./rgb_layout.png?enhanced")).default,
-    width: 1277,
-    height: 512
-}
+// ---------------------------------
+//           U-Joint Media
+// ---------------------------------
 
-export const rgb_left = {
-    path: (await import("./rgb_left.png")).default,
-    enhanced: (await import("./rgb_left.png?enhanced")).default,
-    width: 1283,
-    height: 733
-}
-
-export const rgb_output = {
-    path: (await import("./rgb_output.png")).default,
-    enhanced: (await import("./rgb_output.png?enhanced")).default,
-    width: 864,
-    height: 761
-}
-
-export const rgb_render = {
-    path: (await import("./rgb_render.png")).default,
-    enhanced: (await import("./rgb_render.png?enhanced")).default,
-    width: 1398,
-    height: 1080
-}
-
-export const rgb_right = {
-    path: (await import("./rgb_right.png")).default,
-    enhanced: (await import("./rgb_right.png?enhanced")).default,
-    width: 1168,
-    height: 745
-}
-
-export const rgb_weight_table = {
-    path: (await import("./rgb_weight_table.png")).default,
-    enhanced: (await import("./rgb_weight_table.png?enhanced")).default,
-    width: 627,
-    height: 575
-}
-
-export const u_joint_render = {
-    path: (await import("./u_joint_render.png")).default,
-    enhanced: (await import("./u_joint_render.png?enhanced")).default,
-    width: 2795,
-    height: 2160
-}
+export const u_joint_render = await make_image("baja-2627/u_joint_render", 1553, 1200);
+export const u_joint_anim = await make_image("baja-2627/u_joint_anim", 400, 400, true);
+export const u_joint_fea = await make_image("baja-2627/u_joint_fea", 1380, 771, true);
+export const u_joint_section = await make_image("baja-2627/u_joint_section", 1755, 562, true);

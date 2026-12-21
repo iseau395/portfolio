@@ -1,19 +1,15 @@
 <script lang="ts">
-    import type { Picture } from "@sveltejs/enhanced-img";
+    import type { ImageFile } from "./media_file";
     import Media from "./Media.svelte";
 
-    const { src, src_raw, alt, caption, max_width, width, height, no_margin = false }: {
-        src: Picture,
-        src_raw?: string,
+    const { image, alt, caption, max_width, no_margin = false, unzoomable = false }: {
+        image: ImageFile,
         alt?: string,
         caption?: string,
         max_width?: string,
-        width?: number,
-        height?: number,
-        no_margin?: boolean
+        no_margin?: boolean,
+        unzoomable?: boolean
     } = $props()
-
-    const zoomable = $derived(src_raw != undefined);
 
     let zoomed = $state(false);
 </script>
@@ -77,15 +73,15 @@
     <!-- svelte-ignore a11y_no_static_element_interactions -->
     <!-- svelte-ignore a11y_no_noninteractive_element_interactions -->
     <enhanced:img
-        src={src}
+        src={image.enhanced ?? image.file}
         alt={alt ?? caption}
-        onclick={() => { if (zoomable) zoomed = !zoomed }}
-        class={zoomable ? "zoomable" : ""}
+        onclick={() => { if (!unzoomable) zoomed = !zoomed }}
+        class={!unzoomable ? "zoomable" : ""}
     />
 </Media>
 
-{#if src_raw && zoomed}
+{#if zoomed}
 <button onclick={() => zoomed = !zoomed} aria-label="Zoom Out">
-    <img src={src_raw} alt={alt ?? caption} width={width} height={height} />
+    <img src={image.file} alt={alt ?? caption} width={image.width} height={image.height} />
 </button>
 {/if}

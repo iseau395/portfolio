@@ -1,29 +1,12 @@
 <script lang="ts">
     import Image from "#lib/project_page/Image.svelte";
-
-    import one_way_stand from "#lib/assets/baja-2526/one_way_stand.jpg?enhanced"
-    import one_way_stand_full from "#lib/assets/baja-2526/one_way_stand.jpg"
-
-    import one_way_assem from "#lib/assets/baja-2526/one_way_assem.png?enhanced"
-    import one_way_assem_full from "#lib/assets/baja-2526/one_way_assem.png"
-    import one_way_section from "#lib/assets/baja-2526/one_way_section.png?enhanced"
-    import one_way_section_full from "#lib/assets/baja-2526/one_way_section.png"
-    import one_way_support_fea from "#lib/assets/baja-2526/one_way_support_fea.png?enhanced"
-    import one_way_support_fea_full from "#lib/assets/baja-2526/one_way_support_fea.png"
-    
-    import one_way_cnc from "#lib/assets/baja-2526/one_way_cnc.png?enhanced"
-    import one_way_cnc_full from "#lib/assets/baja-2526/one_way_cnc.png"
-    import one_way_cam from "#lib/assets/baja-2526/one_way_cam.png?enhanced"
-    import one_way_cam_full from "#lib/assets/baja-2526/one_way_cam.png"
+    import * as m from "#lib/assets/baja-2526/index.js"
 </script>
 
 <h1>One Way Bearing Destructive Test</h1>
 <div>
     <Image
-        src={one_way_stand}
-        src_raw={one_way_stand_full}
-        width={4032}
-        height={3024}
+        image={m.one_way_stand}
         max_width=600px
         caption="A photo of the assembled test stand"
     />
@@ -48,10 +31,7 @@
 <h2>Design and Manufacturing</h2>
 <div>
     <Image
-        src={one_way_assem}
-        src_raw={one_way_assem_full}
-        width={1600}
-        height={986}
+        image={m.one_way_assem}
         max_width=500px
         caption="The full SolidWorks assembly. The position of the jack is adjustable depending on how much torque needs to be applied"
     />
@@ -59,17 +39,11 @@
 <br />
 <div>
     <Image
-        src={one_way_section}
-        src_raw={one_way_section_full}
-        width={1214}
-        height={1252}
+        image={m.one_way_section}
         caption="Cross section of the bearing assembly and support"
     />
     <Image
-        src={one_way_support_fea}
-        src_raw={one_way_support_fea_full}
-        width={1352}
-        height={1138}
+        image={m.one_way_support_fea}
         caption="FEA result for the support based on the estimated torque necessary to break the bearings"
     />
 </div>
@@ -83,18 +57,12 @@
 </p>
 <div>
     <Image
-        src={one_way_cnc}
-        src_raw={one_way_cnc_full}
-        width={3000}
-        height={2250}
+        image={m.one_way_cnc}
         max_width=400px
         caption="One of the parts getting milled in the CNC"
     />
     <Image
-        src={one_way_cam}
-        src_raw={one_way_cam_full}
-        width={911}
-        height={657}
+        image={m.one_way_cam}
         caption="One of the toolpaths in Fusion CAM"
     />
 </div>

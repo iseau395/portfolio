@@ -1,24 +1,14 @@
 <script lang="ts">
     import Image from "#lib/project_page/Image.svelte";
 
-    import brake_rotor from "#lib/assets/baja-2526/brake_rotor.png?enhanced"
-    import brake_rotor_full from "#lib/assets/baja-2526/brake_rotor.png"
-
-    import brake_rotor_fea from "#lib/assets/baja-2526/brake_rotor_fea.png?enhanced"
-    import brake_rotor_fea_full from "#lib/assets/baja-2526/brake_rotor_fea.png"
-
-    import brake_rotor_top_study from "#lib/assets/baja-2526/brake_rotor_top_study.png?enhanced"
-    import brake_rotor_top_study_full from "#lib/assets/baja-2526/brake_rotor_top_study.png"
+    import * as m from "#lib/assets/baja-2526/index.js";
 </script>
 
 <h1>Baja SAE Brake Rotor</h1>
 
 <div>
     <Image
-        src={brake_rotor}
-        src_raw={brake_rotor_full}
-        width={1290}
-        height={1186}
+        image={m.brake_rotor}
         max_width=480px
     />
 </div>
@@ -36,17 +26,11 @@
 
 <div>
     <Image
-        src={brake_rotor_top_study}
-        src_raw={brake_rotor_top_study_full}
-        width={1230}
-        height={1192}
+        image={m.brake_rotor_top_study}
         caption="The result of one of many topology optimization studies I ran. I used this as a basis for the rest of the design."
     />
     <Image
-        src={brake_rotor_fea}
-        src_raw={brake_rotor_fea_full}
-        width={1340}
-        height={1320}
+        image={m.brake_rotor_fea}
         caption="The final stress distribution outputed by SolidWorks Simulation."
     />
 </div>

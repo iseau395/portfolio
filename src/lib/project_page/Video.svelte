@@ -1,13 +1,11 @@
 <script lang="ts">
+    import type { VideoFile } from "./media_file";
     import Media from "./Media.svelte";
 
-    const { mp4, webm, alt, caption, width, height, max_width }: {
-        mp4: string,
-        webm?: string,
+    const { video, alt, caption, max_width }: {
+        video: VideoFile,
         alt?: string,
         caption?: string,
-        width?: number,
-        height?: number,
         max_width?: string
     } = $props()
 </script>
@@ -25,10 +23,12 @@
 </style>
 
 <Media caption={caption} max_width={max_width}>
-    <video controls width={width} height={height} aria-label={alt ?? caption}>
-        <source src={mp4} type="video/mp4" />
-        {#if webm}
-        <source src={webm} type="video/webm" />
+    <video controls width={video.width} height={video.height} aria-label={alt ?? caption}>
+        {#if video.mp4}
+        <source src={video.mp4} type="video/mp4" />
+        {/if}
+        {#if video.webm}
+        <source src={video.webm} type="video/webm" />
         {/if}
     </video>
 </Media>
