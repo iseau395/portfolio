@@ -2,6 +2,23 @@
     import type { ImageFile } from "./media_file";
     import Media from "./Media.svelte";
 
+    const images = import.meta.glob<string>(
+        '#lib/assets/**/*.{png,jpg,jpeg,webp,svg}',
+        {
+            eager: true,
+            import: 'default'
+        }
+    );
+
+    // const images_enhanced = import.meta.glob<string>(
+    //     '#lib/assets/**/*.{png,jpg,jpeg,webp,svg}',
+    //     {
+    //         eager: true,
+    //         import: 'default',
+    //         query: { enhanced: true }
+    //     }
+    // );
+
     const { image, alt, caption, max_width, no_margin = false, unzoomable = false }: {
         image: ImageFile,
         alt?: string,
@@ -11,12 +28,15 @@
         unzoomable?: boolean
     } = $props()
 
+    const src = $derived(images[`/src/lib/assets/${image.path}`]);
+    // const enhanced = $derived(images_enhanced[`/src/lib/assets/${image.path}`]);
+
     let zoomed = $state(false);
 </script>
 
 <!-- svelte-ignore css_unused_selector -->
 <style>
-    enhanced\:img {
+    img {
         /* width: auto; */
         height: auto;
 
@@ -28,7 +48,7 @@
         background-color: black;
     }
 
-    enhanced\:img.zoomable {
+    img.zoomable {
         cursor: zoom-in;
     }
 
@@ -72,16 +92,18 @@
     <!-- svelte-ignore a11y_click_events_have_key_events -->
     <!-- svelte-ignore a11y_no_static_element_interactions -->
     <!-- svelte-ignore a11y_no_noninteractive_element_interactions -->
-    <enhanced:img
-        src={image.enhanced ?? image.file}
+    <img
+        src={src}
+        width={image.width}
+        height={image.height}
         alt={alt ?? caption}
         onclick={() => { if (!unzoomable) zoomed = !zoomed }}
         class={!unzoomable ? "zoomable" : ""}
     />
 </Media>
 
-{#if zoomed}
+{#if !unzoomable && zoomed}
 <button onclick={() => zoomed = !zoomed} aria-label="Zoom Out">
-    <img src={image.file} alt={alt ?? caption} width={image.width} height={image.height} />
+    <img src={src} alt={alt ?? caption} width={image.width} height={image.height} />
 </button>
 {/if}
