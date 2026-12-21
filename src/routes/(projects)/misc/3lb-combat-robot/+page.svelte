@@ -10,10 +10,12 @@
     <Image
         image={m.fully_assembled}
         caption="A picture of the fully assembled robot, right before our first match"
+        high_priority
     />
     <Image
         image={m.solidworks_assem}
         caption="A screenshot of the full SolidWorks assembly"
+        high_priority
     />
 </div>
 <p>

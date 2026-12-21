@@ -14,6 +14,7 @@
     <Image
         image={m.u_joint_render}
         max_width=480px
+        high_priority
     />
 </div>
 <div class="vertical">

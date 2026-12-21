@@ -12,6 +12,7 @@
         image={m.cad_transparent}
         max_width=600px
         caption="A screenshot of the SolidWorks assembly, with some parts made transparent"
+        high_priority
     />
 </div>
 

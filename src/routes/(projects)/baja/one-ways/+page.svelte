@@ -9,6 +9,7 @@
         image={m.one_way_stand}
         max_width=600px
         caption="A photo of the assembled test stand"
+        high_priority
     />
 </div>
 

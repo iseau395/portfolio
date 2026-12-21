@@ -19,13 +19,14 @@
     //     }
     // );
 
-    const { image, alt, caption, max_width, no_margin = false, unzoomable = false }: {
+    const { image, alt, caption, max_width, no_margin = false, unzoomable = false, high_priority = false }: {
         image: ImageFile,
         alt?: string,
         caption?: string,
         max_width?: string,
         no_margin?: boolean,
-        unzoomable?: boolean
+        unzoomable?: boolean,
+        high_priority?: boolean
     } = $props()
 
     const src = $derived(images[`/src/lib/assets/${image.path}`]);
@@ -97,6 +98,7 @@
         width={image.width}
         height={image.height}
         alt={alt ?? caption}
+        fetchpriority={high_priority ? "high" : "auto"}
         onclick={() => { if (!unzoomable) zoomed = !zoomed }}
         class={!unzoomable ? "zoomable" : ""}
     />

@@ -14,6 +14,7 @@
     <Image
         image={m.rgb_render}
         max_width=480px
+        high_priority
     />
 </div>
 <p>

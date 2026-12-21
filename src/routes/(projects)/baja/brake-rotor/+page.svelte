@@ -10,6 +10,7 @@
     <Image
         image={m.brake_rotor}
         max_width=480px
+        high_priority
     />
 </div>
 
