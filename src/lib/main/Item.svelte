@@ -12,10 +12,10 @@
 <style>
     a {
         width: calc(50% - 10px);
-        max-width: 125px;
+        max-width: 150px;
+        min-width: 100px;
 
         padding-top: 5px;
-        padding-right: 10px;
 
         display: flex;
         flex-direction: column;
