@@ -18,7 +18,7 @@
 
 <p>
     During spring quarter 2026, I designed, built, and launched a model rocket powered by a G-Motor. It successfully recovered after reaching an apogee of 3,729 feet,
-    breaking the school record. I was the primary designer of the rocket body, working with SolidWorks and OpenRocket, and my two teamates did the avionics and helped
+    breaking the school record. I was the primary designer of the rocket body, working with SolidWorks and OpenRocket, and my two teammates did the avionics and helped
     with manufacturing.
 </p>
 
@@ -48,7 +48,7 @@
 
 <p>
     The custom avionics were integrated into the rocket by mounting the PCB and sensors vertically into the nose cone. I did this by designing a 3D printed
-    bulkhead which bolted into the nose code and had mounting holes for the electonics
+    bulkhead which bolted into the nose code and had mounting holes for the electronics
 </p>
 
 <div>

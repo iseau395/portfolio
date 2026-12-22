@@ -15,7 +15,7 @@
 
 <h2>Purpose and Results</h2>
 <p>
-    For my Baja SAE team I designed and manufactured a one-way bearing (aka sprag clutch) destructive test stand. We primarally use one-way bearings in place
+    For my Baja SAE team I designed and manufactured a one-way bearing (aka sprag clutch) destructive test stand. We primarily use one-way bearings in place
     of a front differential on the car, but they also function as a "mechanical fuse" because they break before the rest of the car does. This protects any
     harder to replace components from damage, but it also means that their failure torque is important
 </p>

@@ -22,7 +22,7 @@
 
 <p>
     I started by running a topology optimization study with SolidWorks to estimate the approximate geometry necessary. I then modeled a rotor which
-    resembled the result and added some more weight-cuttting features of my own, like the circular cutouts around the rim. After trying a lot of
+    resembled the result and added some more weight-cutting features of my own, like the circular cutouts around the rim. After trying a lot of
     variations of cutouts and testing them with SolidWorks FEA, I settled on the design shown here.
 </p>
 
@@ -35,6 +35,6 @@
     <Image
         image={m.brake_rotor_fea}
         alt="FEA result"
-        caption="The final stress distribution outputed by SolidWorks Simulation."
+        caption="The final stress distribution outputted by SolidWorks Simulation."
     />
 </div>

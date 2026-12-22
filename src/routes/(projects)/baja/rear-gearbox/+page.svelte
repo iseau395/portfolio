@@ -79,10 +79,10 @@
     Overall there was a lot of stuff we improved from the previous car:
 </p>
 <ul>
-    <li>Reduced wall thickness from 0.25" to 0.125", and verified structural integrity/ridgidity with FEA</li>
+    <li>Reduced wall thickness from 0.25" to 0.125", and verified structural integrity/rigidity with FEA</li>
     <li>Developed a new, more accurate system for sizing bearings
         <ul>
-            <li>Guarentees the bearings don't wear quickly without greatly increasing weight</li>
+            <li>Guarantees the bearings don't wear quickly without greatly increasing weight</li>
             <li>Shrunk bearings and reduced shaft sizes, saving weight</li>
             <li>Replaced deep-groove ball bearings with cylindrical roller bearings for their higher load capacity at a similar weight/size</li>
         </ul>

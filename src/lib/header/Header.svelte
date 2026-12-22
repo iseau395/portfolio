@@ -26,7 +26,7 @@
         box-sizing: border-box;
     }
 
-    .headerlayerone {
+    .header-layer-one {
         display: flex;
         align-items: center;
         justify-content: right;
@@ -38,7 +38,7 @@
         padding-right: 20px;
     }
 
-    .headerlayertwo {
+    .header-layer-two {
         display: flex;
         justify-content: space-between;
         align-items: center;
@@ -64,14 +64,14 @@
 
 <header>
     <!-- layer one -->
-    <div class="headerlayerone">
+    <div class="header-layer-one">
         <Email />
         <span style="font-size: 8px; color: #666, user-select: none; -webkit-user-select: none;">|</span>
         <Link href="https://www.linkedin.com/in/cole-jarvi/" text="LinkedIn" external />
     </div>
 
     <!-- layer two -->
-    <div class="headerlayertwo">
+    <div class="header-layer-two">
         <!-- Hero Logo -->
         <a href={resolve("")}>
             <img src={logo_svg} alt="COLE JARVI" />

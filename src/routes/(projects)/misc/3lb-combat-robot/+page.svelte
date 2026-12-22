@@ -21,7 +21,7 @@
 </div>
 <p>
     During the 2025-26 school year, I built a 3 pound combat robot to compete in the "Mechanical Mayhem" competition run by UCLA's ASME chapter.
-    Me and my teammate decided to make a 4 wheel drive vertical "drisk" spinner because of it's high manuverability and large area of attack.
+    Me and my teammate decided to make a 4 wheel drive vertical "drisk" spinner because of it's high maneuverability and large area of attack.
 </p>
 <p>
     I used SolidWorks to do most of the CAD modeling and design work, and me and my teammate worked together to manufacture all the parts. Most
@@ -74,6 +74,6 @@
     />
 </div>
 <p>
-    Overall I am pretty happy with the robot. It was both manuveriable and powerful, and we won three different matches by an under 20 second knockout. Our placement
+    Overall I am pretty happy with the robot. It was both maneuverable and powerful, and we won three different matches by an under 20 second knockout. Our placement
     wasn't as high as we had hoped after bad soldering sold a couple matches, but for the matches it worked the robot was great. It's time to work on version two!
 </p>

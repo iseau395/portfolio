@@ -10,15 +10,6 @@
         }
     );
 
-    // const images_enhanced = import.meta.glob<string>(
-    //     '#lib/assets/**/*.{png,jpg,jpeg,webp,svg}',
-    //     {
-    //         eager: true,
-    //         import: 'default',
-    //         query: { enhanced: true }
-    //     }
-    // );
-
     const { image, alt, caption, max_width, no_margin = false, unzoomable = false, high_priority = false }: {
         image: ImageFile,
         alt?: string,
@@ -30,7 +21,6 @@
     } = $props()
 
     const src = $derived(images[`/src/lib/assets/${image.path}`]);
-    // const enhanced = $derived(images_enhanced[`/src/lib/assets/${image.path}`]);
 
     let zoomed = $state(false);
 </script>
