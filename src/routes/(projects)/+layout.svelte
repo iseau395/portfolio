@@ -22,7 +22,7 @@
 </style>
 
 <div>
-    <span>
+    <span class="project-page">
 	{@render children()}
     </span>
 </div>

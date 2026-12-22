@@ -14,7 +14,8 @@
         display: inline-grid;
         grid-template-columns: auto;
         gap: 7px;
-        margin: 0 auto;
+        /* margin: 0 auto; */
+        margin: 0;
 
         width: fit-content;
         height: fit-content;
@@ -25,6 +26,8 @@
         max-width: 100%;
 
         color: var(--subtext-color);
+        line-height: normal;
+        font-size: 1rem;
     }
 </style>
 

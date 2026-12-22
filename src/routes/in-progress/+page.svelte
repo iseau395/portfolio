@@ -11,7 +11,7 @@
         display: flex;
         justify-content: left;
         flex-wrap: wrap;
-        gap: 10px;
+        gap: 16px;
 
         margin-top: 8px;
         margin-bottom: 5px;
