@@ -26,7 +26,7 @@
     <strong>Skills/tools from this project:</strong>
 </p>
 <div class="space-between">
-    <ul>
+    <ul class="no-margin">
         <li>CAD in SolidWorks</li>
         <li>FEA in SolidWorks Simulation
             <ul>
@@ -105,7 +105,6 @@
         caption="FEA result of the input shaft max load case (units=KSI). Passes 1.5 FOS with 7.5% margin"
     />
 </div>
-<br />
 <div>
     <Image
         image={m.rgb_input}

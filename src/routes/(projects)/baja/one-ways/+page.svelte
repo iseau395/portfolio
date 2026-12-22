@@ -38,7 +38,6 @@
         caption="The full SolidWorks assembly. The position of the jack is adjustable depending on how much torque needs to be applied"
     />
 </div>
-<br />
 <div>
     <Image
         image={m.one_way_section}
