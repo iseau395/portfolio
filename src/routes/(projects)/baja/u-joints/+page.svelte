@@ -21,15 +21,15 @@
 
 <div class="box">
 <p class="hanging-indent">
-    <strong>Purpose:</strong><br/>
+    <b>Purpose:</b><br/>
     As the Rear Gearbox engineer, I'm responsible for the joints and shafts connecting the gearbox to the rear wheels. We previously used CV joints,
     but I led the switch to U-joints for their reduced mass, increased efficiency, and easier maintenance, among other benefits.
 </p>
 
 <ul style="margin-top: 0">
-    <strong>Actions:</strong>
+    <b>Actions:</b>
     <li>Researched U-Joint behavior to aid design and prove feasibility to team members</li>
-    <li>Modeled the joint yokes and halfshafts in <strong>SolidWorks</strong>; checked strength using <strong>SolidWorks FEA</strong></li>
+    <li>Modeled the joint yokes and halfshafts in <b>SolidWorks</b>; checked strength using <b>SolidWorks FEA</b></li>
     <li>Iterated to reach torque capacity requirements while meeting the 35&deg; bind angle requirement</li>
     <li>Designed aluminum halfshafts with new geometry to replace the steel halfshafts</li>
     <li>Searched manufacturer catalogs for viable U-joint crosses to model the yokes around</li>
@@ -37,9 +37,9 @@
 </ul>
 
 <ul style="margin-top: 0">
-    <strong>Results:</strong>
-    <li>Reduced joint weight by <strong>6.5%</strong></li>
-    <li>Reduced halfshaft weight by <strong>21.2%</strong></li>
+    <b>Results:</b>
+    <li>Reduced joint weight by <b>6.5%</b></li>
+    <li>Reduced halfshaft weight by <b>21.2%</b></li>
     <li>Joints are now machineable in-house instead of shipped from overseas</li>
     <li>Testing shows the new joints are more power efficient, which will increase the car's top speed</li>
     <li>The new joints will not need to be re-greased or cleaned nearly as much as the old ones</li>

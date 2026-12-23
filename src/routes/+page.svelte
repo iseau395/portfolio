@@ -42,12 +42,12 @@
 <span>All Projects</span>
 
 <Category title="Bruin Racing Baja SAE" first>
-    <strong>2026&ndash;27 &mdash; Rear Gearbox Project Engineer</strong>
+    <b>2026&ndash;27 &mdash; Rear Gearbox Project Engineer</b>
     <div>
         <Item title="Rear Gearbox" alt="Rear gearbox thumbnail" image={thumbnail_rgb} link="baja/rear-gearbox"/>
         <Item title="U-Joints and Halfshafts" alt="U-joint thumbnail"  image={thumbnail_u_joint} link="baja/u-joints"/>
     </div>
-    <strong>2025&ndash;26 &mdash; General Member</strong>
+    <b>2025&ndash;26 &mdash; General Member</b>
     <div>
         <Item title="One-Way Bearing Test" alt="One-way bearing thumbnail"  image={thumbnail_one_way} link="baja/one-ways"/>
         <Item title="Optimized Brake Rotor" alt="Brake rotor thumbnail"  image={thumbnail_brake_rotor} link="baja/brake-rotor"/>

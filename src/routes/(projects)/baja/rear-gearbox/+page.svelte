@@ -25,7 +25,7 @@
     gearbox takes in power from the transmission, and after a static reduction, distributes power to the rear wheels and the driveshaft up to the front.
 </p>
 <p class="no-indent">
-    <strong>Skills/tools from this project:</strong>
+    <b>Skills/tools from this project:</b>
 </p>
 <div class="space-between">
     <ul class="no-margin">
@@ -95,7 +95,7 @@
     <li>Reduced the thickness of the gears to save weight</li>
 </ul>
 <p class="no-indent">
-    <strong>This resulted in a weight reduction of around ~25.4% across the whole assembly</strong> (including <a href={resolve("/baja/u-joints")}>U-joints</a>)
+    <b>This resulted in a weight reduction of around ~25.4% across the whole assembly</b> (including <a href={resolve("/baja/u-joints")}>U-joints</a>)
 </p>
 
 <h2>Media</h2>
