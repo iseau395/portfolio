@@ -53,13 +53,13 @@
         }
     }
 
-    async function keydown(ev: KeyboardEvent)
+    async function submit(ev: SubmitEvent)
     {
-        if (ev.key == "Enter")
-        {
-            await goto(resolve(results[0][1].path));
-            value = "";
-        }
+        ev.preventDefault();
+
+        const first_result_path = resolve(results[0][1].path);
+        await goto(first_result_path);
+        value = "";
     }
 </script>
 
@@ -74,6 +74,11 @@
         border: 1px;
         border-style: solid;
         border-color: rgb(100, 100, 100);
+    }
+
+    form {
+        width: 100%;
+        height: 100%;
     }
 
     input {
@@ -144,7 +149,9 @@
     onfocusin={() => focused = true}
     onfocusout={focus_out}
 >
-    <input type="text" placeholder="Search" bind:value={value} onkeydown={keydown}/>
+    <form onsubmit={submit}>
+        <input type="text" placeholder="Search" bind:value={value} />
+    </form>
     {#if results.length > 0 && focused}
     <ul>
         {#each results as [i, result] (i)}
