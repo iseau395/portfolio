@@ -67,7 +67,7 @@
     <div class="header-layer-one">
         <Email />
         <span style="font-size: 8px; color: #666, user-select: none; -webkit-user-select: none;">|</span>
-        <Link href="https://www.linkedin.com/in/cole-jarvi/" text="LinkedIn" external />
+        <Link href="https://www.linkedin.com/in/cole-jarvi/" external hover_underline>LinkedIn</Link>
     </div>
 
     <!-- layer two -->

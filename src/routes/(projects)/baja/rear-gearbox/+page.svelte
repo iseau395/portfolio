@@ -3,6 +3,7 @@
     
     import Image from "#lib/project_page/Image.svelte";
     import * as m from "#lib/assets/baja-2627/index.js"
+    import Link from "#lib/Link.svelte";
 
     let innerWidth = $state(0);
     let is_desktop = $derived(innerWidth > 700);
@@ -89,13 +90,13 @@
             <li>Replaced deep-groove ball bearings with cylindrical roller bearings for their higher load capacity at a similar weight/size</li>
         </ul>
     </li>
-    <li>Shifted gearbox layout to prevent interference between <a href={resolve("/baja/u-joints")}>U-joints</a> and transmission</li>
+    <li>Shifted gearbox layout to prevent interference between <Link href={resolve("/baja/u-joints")}>U-joints</Link> and transmission</li>
     <li>Redesigned mating with transmission to securely bolt together, reducing deflection</li>
     <li>Adjusted gear reduction to be slightly higher based on new calculations</li>
     <li>Reduced the thickness of the gears to save weight</li>
 </ul>
 <p class="no-indent">
-    <b>This resulted in a weight reduction of around ~25.4% across the whole assembly</b> (including <a href={resolve("/baja/u-joints")}>U-joints</a>)
+    <b>This resulted in a weight reduction of around ~25.4% across the whole assembly (including <Link href={resolve("/baja/u-joints")}>U-joints</Link>)</b>
 </p>
 
 <h2>Media</h2>

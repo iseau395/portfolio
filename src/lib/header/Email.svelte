@@ -10,4 +10,4 @@ import { onMount } from "svelte";
     })
 </script>
 
-<Link href={"mailto:" + email} text="Email" external />
+<Link href={"mailto:" + email} external hover_underline>Email</Link>

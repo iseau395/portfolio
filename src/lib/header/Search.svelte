@@ -150,7 +150,7 @@
     onfocusout={focus_out}
 >
     <form onsubmit={submit}>
-        <input type="text" placeholder="Search" bind:value={value} />
+        <input type="text" placeholder="Search" autocomplete="off" bind:value={value} />
     </form>
     {#if results.length > 0 && focused}
     <ul>
