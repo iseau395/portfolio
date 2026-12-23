@@ -74,7 +74,7 @@
 </style>
 
 
-<a href={resolve(link as any)}>
+<a href={resolve(link)}>
     <div>
         <img src={image} alt={alt} />
     </div>

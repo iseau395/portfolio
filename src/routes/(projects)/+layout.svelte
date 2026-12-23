@@ -1,7 +1,10 @@
 <script lang="ts">
+    import type { Snippet } from "svelte";
     import "./layout.css"
 
-	let { children } = $props();
+	const { children }: {
+        children: Snippet
+    } = $props();
 </script>
 
 <style>

@@ -10,7 +10,7 @@ export interface ImageFile {
     height: number,
 }
 
-export async function make_video(path: string, width: number, height: number): Promise<VideoFile> {
+export function make_video(path: string, width: number, height: number): VideoFile {
     return {
         path,
         width,
@@ -18,7 +18,7 @@ export async function make_video(path: string, width: number, height: number): P
     }
 }
 
-export async function make_image(path: string, width: number, height: number): Promise<ImageFile> {
+export function make_image(path: string, width: number, height: number): ImageFile {
     return {
         path,
         width,

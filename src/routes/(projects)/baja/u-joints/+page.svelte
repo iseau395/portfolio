@@ -3,7 +3,7 @@
     import * as m from "#lib/assets/baja-2627/index.js"
 
     let innerWidth = $state(0);
-    let is_desktop = $derived(innerWidth > 700);
+    // let is_desktop = $derived(innerWidth > 700);
 </script>
 
 <svelte:window bind:innerWidth />

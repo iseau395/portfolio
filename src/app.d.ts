@@ -10,4 +10,9 @@ declare global {
 	}
 }
 
+// override `resolve` type
+declare module '$app/paths' {
+  export function resolve(pathname: string): string;
+}
+
 export {};

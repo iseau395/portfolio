@@ -1,4 +1,5 @@
 <script lang="ts">
+    import { resolve } from '$app/paths';
 	import { page } from '$app/state';
 </script>
 
@@ -30,5 +31,5 @@
 <div>
 	<h1>Error: {page.status}</h1>
 	<p>Error Message: {page.error?.message}</p>
-	<a href="/">Go back home</a>
+	<a href={resolve("/")}>Go back home</a>
 </div>

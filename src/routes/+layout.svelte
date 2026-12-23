@@ -5,8 +5,11 @@
 	import favicon from '#lib/assets/favicon.svg';
     import Header from '#lib/header/Header.svelte';
     import Sidebar from '#lib/Sidebar.svelte';
+    import type { Snippet } from "svelte";
 
-	let { children } = $props();
+	const { children }: {
+		children: Snippet
+	} = $props();
 </script>
 
 <svelte:head>
