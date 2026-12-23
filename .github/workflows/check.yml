@@ -1,4 +1,4 @@
-name: SvelteKit Build Check
+name: SvelteKit Check/Lint/Build
 
 on:
   push:
