@@ -80,7 +80,7 @@
     <span>Choose a Project</span>
     <ul>
         <li><a href={resolve("baja/rear-gearbox")}>Baja Rear Gearbox</a></li>
-        <li><a href={resolve("baja/u-joints")}>Baja U-Joints</a></li>
+        <li><a href={resolve("baja/u-joints")}>Baja U-Joints and Halfshafts</a></li>
         <li><a href={resolve("baja/one-ways")}>Baja One-Way Bearings</a></li>
         <li><a href={resolve("baja/brake-rotor")}>Baja Brake Rotor</a></li>
         <li><a href={resolve("misc/g-rocket")}>G-Motor Model Rocket</a></li>

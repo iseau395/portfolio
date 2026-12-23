@@ -2,7 +2,7 @@ Get image dimensions:
 ffprobe -v error -select_streams v:0 -show_entries stream=width,height -of csv=s=x:p=0 input.png
 
 Scale for thumbnail:
-ffmpeg -i input.png -vf "scale=-1:125" output.png
+ffmpeg -i input.png -vf "scale=-1:150" output.png
 
 Compress image:
 ffmpeg -i input.png -vf "scale=-1:1200" -compression_level 6 -quality 80 output.webp
