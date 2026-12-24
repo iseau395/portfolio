@@ -10,7 +10,7 @@ export const rgb_integration = make_image("baja-2627/rgb_integration.webp", 807,
 export const rgb_layout = make_image("baja-2627/rgb_layout.webp", 1277, 512);
 export const rgb_left = make_image("baja-2627/rgb_left.webp", 1283, 733);
 export const rgb_output = make_image("baja-2627/rgb_output.webp", 864, 761);
-export const rgb_render = make_image("baja-2627/rgb_render.webp", 1398, 1080);
+export const rgb_render = make_image("baja-2627/rgb_render.webp", 1620, 1080);
 export const rgb_right = make_image("baja-2627/rgb_right.webp", 1168, 745);
 export const rgb_weight_table = make_image("baja-2627/rgb_weight_table.webp", 627, 575);
 
