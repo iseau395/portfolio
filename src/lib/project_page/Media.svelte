@@ -27,7 +27,7 @@
 
         color: var(--subtext-color);
         line-height: normal;
-        font-size: 1rem;
+        font-size: 15px;
     }
 </style>
 
