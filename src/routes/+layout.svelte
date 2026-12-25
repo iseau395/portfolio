@@ -6,10 +6,20 @@
     import Header from '#lib/header/Header.svelte';
     import Sidebar from '#lib/Sidebar.svelte';
     import type { Snippet } from "svelte";
+    import { afterNavigate } from "$app/navigation";
 
 	const { children }: {
 		children: Snippet
 	} = $props();
+
+	let main: HTMLElement | undefined = $state();
+
+	afterNavigate(({ type }) => {
+		if (main && type != "popstate")
+		{
+			main.scrollTop = 0;
+		}
+	})
 </script>
 
 <svelte:head>
@@ -84,7 +94,7 @@
 <div>
 	<Sidebar />
 
-	<main>
+	<main bind:this={main}>
 	{@render children()}
 	</main>
 </div>
