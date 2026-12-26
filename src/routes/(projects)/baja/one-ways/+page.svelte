@@ -3,7 +3,7 @@
     import * as m from "#lib/assets/baja-2526/index.js"
 </script>
 
-<h1>One Way Bearing Destructive Test</h1>
+<h1>One Way Bearing Destructive Test (2025&ndash;26)</h1>
 <div>
     <Image
         image={m.one_way_stand}

@@ -54,11 +54,15 @@
     </div>
 </Category>
 <Category title="Miscellaneous Projects">
+    <!-- <b>2025&ndash;26</b> -->
     <div>
         <Item title="G-Motor Model Rocket" alt="Rocket thumbnail"  image={thumbnail_g_rocket} link="misc/g-rocket"/>
         <Item title="3lb Combat Robot" alt="Combat robot thumbnail"  image={thumbnail_combat_robot} link="misc/3lb-combat-robot"/>
-        <!-- <Item title="Custom-Built PC" alt="PC thumbnail"  image={image_1} link="misc/custom-pc"/> -->
     </div>
+    <!-- <b>Before 2025</b>
+    <div>
+        <Item title="Custom-Built PC" alt="PC thumbnail"  image={image_1} link="misc/custom-pc"/>
+    </div> -->
 </Category>
 <!-- <Category title="VRC Competitive Robotics (High School)">
     <div>

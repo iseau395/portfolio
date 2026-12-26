@@ -45,7 +45,7 @@
 		font-size: 14px;
 		
 		background-color: var(--background-color);
-		color: white;
+		color: #f0f0f0;
 	}
 	@supports (font-variation-settings: normal) {
 		:root { font-family: InterVariable, system-ui, sans-serif; }

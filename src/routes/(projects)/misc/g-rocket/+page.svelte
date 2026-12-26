@@ -5,7 +5,7 @@
     import * as m from "#lib/assets/g-rocket/index.js"
 </script>
 
-<h1>Solid G-Motor Model Rocket</h1>
+<h1>Solid G-Motor Model Rocket (2026)</h1>
 
 <div>
     <Image

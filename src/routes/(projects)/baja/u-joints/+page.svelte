@@ -1,6 +1,7 @@
 <script lang="ts">
     import Image from "#lib/project_page/Image.svelte";
     import * as m from "#lib/assets/baja-2627/index.js"
+    import Link from "#lib/Link.svelte";
 
     let innerWidth = $state(0);
     // let is_desktop = $derived(innerWidth > 700);
@@ -8,7 +9,7 @@
 
 <svelte:window bind:innerWidth />
 
-<h1>Baja SAE U-Joints and Halfshafts</h1>
+<h1>Baja SAE U-Joints and Halfshafts (2026&ndash;27)</h1>
 
 <div>
     <Image
@@ -22,7 +23,7 @@
 <div class="box">
 <p class="hanging-indent">
     <b>Purpose:</b><br/>
-    As the Rear Gearbox engineer, I'm responsible for the joints and shafts connecting the gearbox to the rear wheels. We previously used CV joints,
+    As the <Link href="baja/rear-gearbox">Rear Gearbox</Link> engineer, I'm responsible for the joints and shafts connecting the gearbox to the rear wheels. We previously used CV joints,
     but I led the switch to U-joints for their reduced mass, increased efficiency, and easier maintenance, among other benefits.
 </p>
 

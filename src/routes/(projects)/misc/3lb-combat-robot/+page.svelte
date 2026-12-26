@@ -5,7 +5,7 @@
     import * as m from "#lib/assets/combat-robot/index.js"
 </script>
 
-<h1>3lb Combat Robot</h1>
+<h1>3lb Combat Robot (2025&ndash;26)</h1>
 <div>
     <Image
         image={m.fully_assembled}

@@ -4,7 +4,7 @@
     import * as m from "#lib/assets/baja-2526/index.js";
 </script>
 
-<h1>Baja SAE Brake Rotor</h1>
+<h1>Baja SAE Brake Rotor (2025)</h1>
 
 <div>
     <Image

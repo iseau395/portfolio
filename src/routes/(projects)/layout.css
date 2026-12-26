@@ -41,10 +41,11 @@
     }
     div.vertical {
         flex-direction: column;
+        align-items: center;
     }
 
     .box {
-        background-color: rgb(25, 25, 25);
+        background-color: rgb(30, 30, 30);
         
         border-style: solid;
         border-width: 2px;

@@ -4,6 +4,7 @@ import { make_image } from "#lib/project_page/media_file.js"
 //           RGB Media
 // -----------------------------
 
+export const rgb_housing_fea = make_image("baja-2627/rgb_housing_fea.webp", 1320, 795);
 export const rgb_input_fea = make_image("baja-2627/rgb_input_fea.webp", 1511, 782);
 export const rgb_input = make_image("baja-2627/rgb_input.webp", 1085, 712);
 export const rgb_integration = make_image("baja-2627/rgb_integration.webp", 807, 786);
